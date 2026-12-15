@@ -2,3 +2,11 @@ secrets.h
 
 # Deployment secrets (bus-fare/DEPLOY.md)
 .railway-secrets.env
+
+# Local junk (added 2026-12-14)
+.~lock.*#
+WhatsApp Image *
+WhatsApp Unknown *
+*.zip
+# Machine-specific Django settings (may hold secrets)
+bus-fare/server/config/local_settings.py
